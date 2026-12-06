@@ -1,0 +1,16 @@
+{
+  "name": "Vyna Bike Conveyance",
+  "short_name": "Vyna Conveyance",
+  "description": "Vyna Electric - daily bike & car conveyance, GPS visits and monthly claim reports.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#DB0D0D",
+  "theme_color": "#DB0D0D",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
